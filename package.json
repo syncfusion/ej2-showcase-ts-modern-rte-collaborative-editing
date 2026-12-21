@@ -1,0 +1,41 @@
+{
+    "name": "@syncfusion/ej2-ts-modern-rte-collab-editing",
+    "private": true,
+    "version": "1.0.0",
+    "description": "EJ2 TypeScript RichTextEditorUI - Collaborative Editing",
+    "author": "Syncfusion Inc.",
+    "license": "SEE LICENSE IN license",
+    "scripts": {
+        "start": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview",
+        "ci-publish": "gulp publish-sample"
+    },
+    "dependencies": {
+        "@syncfusion/ej2-base": "*",
+        "@syncfusion/ej2-richtexteditor-ui": "*",
+        "@syncfusion/ej2-layouts": "*",
+        "@syncfusion/ej2-buttons": "*",
+        "@syncfusion/ej2-dropdowns": "*",
+        "@syncfusion/ej2-inputs": "*",
+        "@syncfusion/ej2-lists": "*",
+        "@syncfusion/ej2-navigations": "*",
+        "@syncfusion/ej2-popups": "*",
+        "@syncfusion/ej2-splitbuttons": "*",
+        "@syncfusion/ej2-tailwind3-theme": "*",
+        "y-websocket": "^3.0.0",
+        "y-protocols": "^1.0.7",
+        "yjs": "^13.6.30"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@syncfusion/ej2-showcase-helper": "*",
+        "@types/node": "^24.12.3",
+        "eslint": "^10.3.0",
+        "globals": "^17.6.0",
+        "typescript": "~6.0.2",
+        "typescript-eslint": "^8.59.2",
+        "vite": "^4.5.0"
+    }
+}
